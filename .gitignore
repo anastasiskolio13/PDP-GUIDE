@@ -1,0 +1,11 @@
+# Typst build output
+*.pdf
+*.svg
+*.png
+!assets/**
+
+# Editor / OS
+.vscode/*
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
