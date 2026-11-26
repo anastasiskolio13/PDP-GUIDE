@@ -1,4 +1,4 @@
-# my-guide-content
+# pdp-guide
 
 Το περιεχόμενο (μαθήματα) του οδηγού, γραμμένο σε [Typst](https://typst.app).
 Το site διαβάζει αυτό το repo και φτιάχνει τις σελίδες του από τους φακέλους, τα `README.md` και τα
@@ -7,7 +7,7 @@
 ## Δομή
 
 ```
-my-guide-content/
+pdp-guide/
 ├── README.md                     ← αυτό το αρχείο
 ├── LICENSE                       ← CC BY-SA 4.0
 └── level/
