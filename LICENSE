@@ -1,5 +1,6 @@
 PDP Guide
-Copyright (c) 2026 Anastasis Koliopoulos and Dimitris Athanasopoulos.
+Copyright (c) 2026 The PDP Guide Team: 
+Nikos Papaspyrou, Dimitris Fotakis, Anastasis Koliopoulos, Diomidis Varvaresos and Dimitris Athanasopoulos.
 https://github.com/anastasiskolio13/pdp-guide
 
 Except where otherwise noted, everything in this repository is licensed
@@ -18,7 +19,7 @@ ATTRIBUTION
 
 Every use must credit the work in this form, including the link:
 
-    PDP Guide by Anastasis Koliopoulos and Dimitris Athanasopoulos
+    PDP Guide by the PDP Guide Team
     https://github.com/anastasiskolio13/pdp-guide
     Licensed under CC BY-NC-SA 4.0
 
@@ -30,16 +31,15 @@ Adapted versions (changed, extended or translated) are credited in this
 form, including the link, and are shared under CC BY-NC-SA 4.0 or a
 later version of it:
 
-    <title> by <you>, adapted from PDP Guide by Anastasis Koliopoulos
-    and Dimitris Athanasopoulos
+    <title> by <you>, adapted from PDP Guide by the PDP Guide Team
     https://github.com/anastasiskolio13/pdp-guide
     Licensed under CC BY-NC-SA 4.0
 
 NO COMMERCIAL USE
 
-Commercial use of this material is not permitted. Anastasis Koliopoulos
-and Dimitris Athanasopoulos do not offer commercial licenses or any
-permission beyond those of CC BY-NC-SA 4.0.
+Commercial use of this material is not permitted. The PDP Guide Team
+does not offer commercial licenses or any permission beyond those of
+CC BY-NC-SA 4.0.
 
 NAMES AND LOGOS
 
@@ -51,10 +51,9 @@ it does not allow anyone to imply endorsement by any of them.
 
 THIRD-PARTY MATERIAL
 
-Material that Anastasis Koliopoulos and Dimitris Athanasopoulos do not
-own is not covered by this license. It belongs to its respective owners
-and is included only so the PDP Guide website and lessons can display
-it. This includes:
+Material that the PDP Guide Team does not own is not covered by this
+license. It belongs to its respective owners and is included only so the
+PDP Guide website and lessons can display it. This includes:
 
   - problems from the competition and from other sites (such as AtCoder
     and CSES): their statements, tests and official solutions belong to
