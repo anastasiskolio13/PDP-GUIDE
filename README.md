@@ -2,23 +2,7 @@
 Οδηγός με μαθήματα για τον Πανελλήνιο Διαγωνισμό Πληροφορικής, οργανωμένα σε επίπεδα
 (Basic, Junior, Senior) και γραμμένα σε [Typst](https://typst.app).
 
-Όλο το περιεχόμενο βρίσκεται στον φάκελο [`my-guide-content/`](my-guide-content/). Εκεί, το
-[README](my-guide-content/README.md) εξηγεί τη δομή, τα μεταδεδομένα των μαθημάτων και πώς
-μπορείς να διορθώσεις ή να προσθέσεις μαθήματα.
-
-```
-pdp-guide/
-├── README.md
-├── LICENSE
-└── my-guide-content/
-    ├── README.md
-    └── level/
-        ├── 01-basic/
-        ├── 02-junior/
-        └── 03-senior/
-```
-
-## Άδεια:
+## License:
 
 [![CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
